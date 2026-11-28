@@ -12,7 +12,7 @@
 
 <br>
 
-## About
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-about.svg" height="40" alt="About" />
 
 Software engineer with **6+ years of production PHP experience**, specialising in **Laravel SaaS platforms, payment integrations and WhatsApp/AI messaging systems**.
 
@@ -32,7 +32,7 @@ I build backend systems that stay reliable under real traffic: queues, webhooks,
 <img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/status.svg" width="100%" alt="Currently Team Lead at 5D Solutions. Based in Rawalpindi, Pakistan. Open to remote, freelance and contract-to-hire." />
 </p>
 
-## Tech Stack
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-tech-stack.svg" height="40" alt="Tech Stack" />
 
 <p align="center">
 <a href="https://muhammad-farooq.vercel.app"><img src="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,react,nextjs,angular,bootstrap,html,css,cpp,mysql,redis,git,github,bitbucket&perline=9" alt="Tech stack" /></a>
@@ -65,11 +65,11 @@ I build backend systems that stay reliable under real traffic: queues, webhooks,
 <img src="https://img.shields.io/badge/Test--driven-334155?style=flat-square&labelColor=334155" alt="Test-driven" />
 </p>
 
-## What I Build
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-what-i-build.svg" height="40" alt="What I Build" />
 
 <a href="https://muhammad-farooq.vercel.app"><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/e19ddfd72b94d8f8a7f7a4b93a6c135e375ad5f8/assets/cards.svg" width="100%" alt="Focus areas and selected work" /></a>
 
-## Experience
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-experience.svg" height="40" alt="Experience" />
 
 <details open>
 <summary><b>Team Lead / Software Developer</b> · 5D Solutions · <i>Jan 2025 – Present</i></summary>
@@ -104,13 +104,13 @@ I build backend systems that stay reliable under real traffic: queues, webhooks,
 
 </details>
 
-## Education &amp; Certification
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-education.svg" height="40" alt="Education &amp; Certification" />
 
 - **Master of Computer Science**: PMAS-Arid Agriculture University, Rawalpindi · 2015–2017
 - **BSc Computer Science**: University of Gujrat · 2012–2014
 - **Huawei Certified Network Associate (HCNA)**
 
-## Beyond Code
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-beyond-code.svg" height="40" alt="Beyond Code" />
 
 Badminton and table tennis.
 
