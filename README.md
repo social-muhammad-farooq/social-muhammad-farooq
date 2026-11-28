@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/hero.svg" width="100%" alt="Muhammad Farooq, Senior Laravel and PHP Engineer" />
+<picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/hero-m.svg?v=5" /><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/hero.svg?v=5" alt="Muhammad Farooq, Senior Laravel and PHP Engineer" /></picture>
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-about.svg" height="76" alt="About" />
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-about.svg?v=5" alt="About" />
 
 Software engineer with **6+ years of production PHP experience**, specialising in **Laravel SaaS platforms, payment integrations and WhatsApp/AI messaging systems**.
 
@@ -29,10 +29,10 @@ I build backend systems that stay reliable under real traffic: queues, webhooks,
 - Automation workflows and background job processing with Laravel Queues and Artisan commands
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/status.svg" width="100%" alt="Currently Team Lead at 5D Solutions. Based in Rawalpindi, Pakistan. Open to remote, freelance and contract-to-hire." />
+<picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/status-m.svg?v=5" /><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/status.svg?v=5" alt="Currently Team Lead at 5D Solutions. Based in Rawalpindi, Pakistan. Open to remote, freelance and contract-to-hire." /></picture>
 </p>
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-tech-stack.svg" height="76" alt="Tech Stack" />
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-tech-stack.svg?v=5" alt="Tech Stack" />
 
 <p align="center">
 <a href="https://muhammad-farooq.vercel.app"><img src="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,react,nextjs,angular,bootstrap,html,css,cpp,mysql,redis,git,github,bitbucket&perline=9" alt="Tech stack" /></a>
@@ -65,26 +65,26 @@ I build backend systems that stay reliable under real traffic: queues, webhooks,
 <img src="https://img.shields.io/badge/Test--driven-334155?style=flat-square&labelColor=334155" alt="Test-driven" />
 </p>
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-what-i-build.svg" height="76" alt="What I Build" />
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-what-i-build.svg?v=5" alt="What I Build" />
 
-<a href="https://muhammad-farooq.vercel.app"><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/e19ddfd72b94d8f8a7f7a4b93a6c135e375ad5f8/assets/cards.svg" width="100%" alt="Focus areas and selected work" /></a>
+<a href="https://muhammad-farooq.vercel.app"><picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/cards-m.svg?v=5" /><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/e19ddfd72b94d8f8a7f7a4b93a6c135e375ad5f8/assets/cards.svg" alt="Focus areas and selected work" /></picture></a>
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-experience.svg" height="76" alt="Experience" />
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-experience.svg?v=5" alt="Experience" />
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/experience.svg" width="100%" alt="Experience. Team Lead / Software Developer at 5D Solutions, Jan 2025 – Present: Lead and manage the development team: assign tasks, track daily progress, give technical guidance; Provide technical guidance and support to resolve development challenges; Run code reviews to enforce coding standards and best practices; Plan task distribution by team members' skills and project priorities; Coordinate with the team to resolve technical issues and ensure timely project delivery; Oversee development, testing and deployment to keep code quality and project stability high. Software Developer at Migastone App Development, Jan 2020 – Dec 2024: Designed and built software solutions to solve pain points for various clients; Fixed errors and modified existing code; Built and maintained applications with Laravel, Zend, CodeIgniter, Vue 3, AngularJS and Bootstrap; Worked on the Migasender and Migachat backends, payment integrations and queue jobs. Assistant Network Administrator &amp; Lecturer at GIMS University, Oct 2017 – Dec 2019: Defined and implemented policies for IT equipment purchasing and usage; Lecturer, Jan 2018 – Feb 2019." />
+<picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/experience-m.svg?v=5" /><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/experience.svg?v=5" alt="Experience. Team Lead / Software Developer at 5D Solutions, Jan 2025 – Present: Lead and manage the development team: assign tasks, track daily progress, give technical guidance; Provide technical guidance and support to resolve development challenges; Run code reviews to enforce coding standards and best practices; Plan task distribution by team members' skills and project priorities; Coordinate with the team to resolve technical issues and ensure timely project delivery; Oversee development, testing and deployment to keep code quality and project stability high. Software Developer at Migastone App Development, Jan 2020 – Dec 2024: Designed and built software solutions to solve pain points for various clients; Fixed errors and modified existing code; Built and maintained applications with Laravel, Zend, CodeIgniter, Vue 3, AngularJS and Bootstrap; Worked on the Migasender and Migachat backends, payment integrations and queue jobs. Assistant Network Administrator &amp; Lecturer at GIMS University, Oct 2017 – Dec 2019: Defined and implemented policies for IT equipment purchasing and usage; Lecturer, Jan 2018 – Feb 2019." /></picture>
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-education.svg" height="76" alt="Education &amp; Certification" />
+<picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-education-m.svg?v=5" /><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-education.svg?v=5" alt="Education &amp; Certification" /></picture>
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/education.svg" width="100%" alt="Master of Computer Science, PMAS-Arid Agriculture University, Rawalpindi, 2015 to 2017. BSc Computer Science, University of Gujrat, 2012 to 2014. Huawei Certified Network Associate (HCNA)." />
+<picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/education-m.svg?v=5" /><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/education.svg?v=5" alt="Master of Computer Science, PMAS-Arid Agriculture University, Rawalpindi, 2015 to 2017. BSc Computer Science, University of Gujrat, 2012 to 2014. Huawei Certified Network Associate (HCNA)." /></picture>
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-beyond-code.svg" height="76" alt="Beyond Code" />
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/h-beyond-code.svg?v=5" alt="Beyond Code" />
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/hobbies.svg" height="56" alt="Badminton and table tennis" />
+<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/hobbies.svg?v=5" alt="Badminton and table tennis" />
 
 <br>
 
 <p align="center">
-<a href="mailto:muhammad.farooq.raaj@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-muhammad.farooq.raaj%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></a>
+<a href="mailto:muhammad.farooq.raaj@gmail.com"><picture><source media="(max-width: 1011px)" srcset="https://img.shields.io/badge/Let's_Talk-Email_me-2563EB?style=for-the-badge&logo=gmail&logoColor=white" /><img src="https://img.shields.io/badge/Let's_Talk-muhammad.farooq.raaj%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></picture></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/footer.svg" width="100%" alt="Let's build something reliable together" />
+<picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/footer-m.svg?v=5" /><img src="https://raw.githubusercontent.com/social-muhammad-farooq/social-muhammad-farooq/main/assets/footer.svg?v=5" alt="Let's build something reliable together" /></picture>
