@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="223" height="40" viewBox="0 0 223 40" role="img" aria-label="Beyond Code"><rect x="0" y="6" width="5" height="28" rx="2.5" fill="#2563EB"/><text x="18" y="29" font-family="Verdana, Geneva, 'DejaVu Sans', sans-serif" font-size="24" font-weight="700" fill="#3B82F6">Beyond Code</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="64" viewBox="0 0 680 64" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Beyond Code">
+<defs>
+<linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".7"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient>
+<radialGradient id="dot"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".4" stop-color="#8B5CF6" stop-opacity=".8"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.in{opacity:0;animation:in .6s ease-out forwards}
+.k{animation-delay:.15s}.t{animation-delay:.25s}
+.ln{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:draw 1.2s .35s ease-out forwards}
+.dot{opacity:0;animation:run 4s 1.4s ease-in-out infinite}
+.glow{animation:pulse 3s ease-in-out infinite}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes draw{to{transform:scaleX(1)}}
+@keyframes run{0%{opacity:0;transform:translateX(0)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translateX(373px)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:.7}}
+@media (prefers-reduced-motion:reduce){.in,.ln,.dot,.glow{animation:none;opacity:1;transform:none}.dot{opacity:0}}
+</style>
+<rect class="glow" x="2" y="10" width="48" height="48" rx="14" fill="url(#chip)" opacity=".35"/>
+<g class="in"><rect x="2" y="8" width="48" height="48" rx="14" fill="url(#chip)"/><rect x="2.5" y="8.5" width="47" height="47" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".25"/><g transform="translate(14,20)"><path fill="#fff" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></g></g>
+<text class="in k" x="68" y="22" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2.5" fill="#8B949E">06 <tspan fill="#8B5CF6">/</tspan> OFF THE KEYBOARD</text>
+<text class="in t" x="68" y="52" font-family="Verdana, Geneva, 'DejaVu Sans', sans-serif" font-size="26" font-weight="700" fill="url(#txt)">Beyond Code</text>
+<rect class="ln" x="267" y="42" width="413" height="2" rx="1" fill="url(#ln)"/>
+<circle class="dot" cx="267" cy="43" r="6" fill="url(#dot)"/>
+</svg>
